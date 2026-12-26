@@ -5,7 +5,7 @@ RESALT: **`@sennikovb`** · Email: `founder@resalt.org`
 
 Designing and operating production systems at the intersection of business operations, distributed software architecture, cryptography, and offline on-device AI:
 
-- **[RESALT Messenger (`RESALT_`)](https://resalt.org)** — End-to-end encrypted mobile communications (`Curve25519`, `XSalsa20-Poly1305`, per-group `Ed25519`, `Argon2id` + iOS Secure Enclave), firewall-resilient port-443 VoIP (`CallKit`/`PushKit`), 100% offline in-RAM `Whisper` & local `Qwen` AI on Metal GPU, and On-Premise enterprise/sovereign deployments ([App Store](https://apps.apple.com/app/id6779286438) · [TestFlight](https://testflight.apple.com/join/tUGA3vHZ)).
+- **[RESALT Messenger (`RESALT_`)](https://resalt.org)** — End-to-end encrypted mobile communications (`Curve25519`, `XSalsa20-Poly1305`, per-group `Ed25519`, `Argon2id` + iOS Secure Enclave), firewall-resilient port-443 VoIP (`CallKit`/`PushKit`), 100% offline in-RAM `Whisper` speech-to-text on Metal GPU, and On-Premise enterprise/sovereign deployments ([App Store](https://apps.apple.com/app/id6779286438) · [TestFlight](https://testflight.apple.com/join/tUGA3vHZ)).
 - **[BUANA ERP](https://erp.resalt.org)** — Modular multi-tenant operational ERP platform covering multi-country manufacturing, weight-allocated landed COGS, unit-level warehouse logistics, multi-currency finance, and B2B wholesale.
 - **[RESALT Studio](https://studio.resalt.org)** — Independent systems engineering studio building tailored ERP platforms, applied AI workflows, and zero-trust communications infrastructure.
 
