@@ -1,6 +1,6 @@
 # Bulat Sennikov
 
-**Founder & Product Architect at [RESALT Studio](https://studio.resalt.org)**  
+**Entrepreneur · Software Architect · Founder of [RESALT Studio](https://studio.resalt.org)**  
 RESALT: **`@sennikovb`** · Email: `founder@resalt.org`
 
 Designing and operating production systems at the intersection of business operations, distributed software architecture, cryptography, and offline on-device AI:
